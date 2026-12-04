@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens — mirror the Figma "Tokens" collection.
+ * Use these as Tailwind classes: bg-primary, text-text-muted, border-border, ...
+ * Never hard-code hex colours inside components.
+ */
+@theme {
+  --font-sans: var(--font-hind), "Noto Sans Bengali", system-ui, sans-serif;
+
+  --color-primary: #0f766e;
+  --color-primary-strong: #115e59;
+  --color-primary-soft: #ccfbf1;
+  --color-primary-tint: #f0fdfa;
+
+  --color-bg: #f5f7f6;
+  --color-surface: #ffffff;
+  --color-border: #e2e8f0;
+  --color-muted-bg: #f1f5f9;
+
+  --color-text: #0f172a;
+  --color-text-muted: #64748b;
+  --color-text-inverse: #ffffff;
+
+  --color-danger: #dc2626;
+  --color-danger-soft: #fee2e2;
+  --color-danger-tint: #fef2f2;
+  --color-warning: #b45309;
+  --color-warning-soft: #fef3c7;
+  --color-success: #15803d;
+  --color-success-soft: #dcfce7;
+  --color-info: #1d4ed8;
+  --color-info-soft: #dbeafe;
+  --color-blood: #be123c;
+  --color-blood-soft: #ffe4e6;
+
+  --radius-card: 1rem;
+  --radius-control: 0.75rem;
+}
+
+html,
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Visible keyboard focus everywhere (accessibility requirement). */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
