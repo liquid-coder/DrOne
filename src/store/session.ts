@@ -37,7 +37,7 @@ export const useSession = create<SessionState>()(
       signOut: () => set({ user: null }),
     }),
     {
-      name: "shasthosheba:v1:session",
+      name: "drone:v1:session",
       storage: createJSONStorage(() => localStorage),
       partialize: ({ lang, user }) => ({ lang, user }),
       // Static HTML is rendered with defaults; read localStorage after mount

@@ -9,14 +9,14 @@ import { cn } from "@/lib/cn";
 
 export function Logo({ href = "/", size = "md" }: { href?: string; size?: "md" | "lg" }) {
   return (
-    <Link href={href} className="flex items-center gap-2.5" aria-label="ShasthoSheba AI">
+    <Link href={href} className="flex items-center gap-2.5" aria-label="DrOne">
       <span className={cn("inline-flex rounded-[10px] bg-primary text-text-inverse", size === "lg" ? "p-4 rounded-3xl" : "p-1.5")}>
         <HeartPulse className={size === "lg" ? "size-10" : "size-6"} aria-hidden />
       </span>
       {size === "md" && (
         <span className="flex flex-col leading-tight">
-          <span className="font-semibold text-text">স্বাস্থ্যসেবা AI</span>
-          <span className="text-[11px] text-text-muted">ShasthoSheba</span>
+          <span className="font-semibold text-text">DrOne</span>
+          <span className="text-[11px] text-text-muted">AI Health Navigator</span>
         </span>
       )}
     </Link>

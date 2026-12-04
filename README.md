@@ -1,11 +1,11 @@
-# স্বাস্থ্যসেবা AI · ShasthoSheba AI
+# DrOne · AI health navigator for Bangladesh
 
 **Intelligent healthcare access & emergency coordination for Bangladesh.**
 Aethermind 2026 · Medical & Healthcare · Round 1 frontend prototype.
 
 **Live demo:** https://dr-one-sable.vercel.app/
 
-ShasthoSheba AI is one trusted access layer that helps people in Bangladesh find the right
+DrOne is one trusted access layer that helps people in Bangladesh find the right
 next step in care: a safe bilingual AI navigator, medicine availability at nearby
 pharmacies, verified doctors, private blood requests to verified facilities, and a private
 health wallet with consent-based sharing.
@@ -15,7 +15,7 @@ health wallet with consent-based sharing.
 > availability data is **demo data**, labelled in the UI. The AI Navigator in Round 1 is a
 > local rule-based simulation; no LLM API is called.
 
-> ShasthoSheba AI is **not** an emergency service, hospital, pharmacy, blood bank or doctor.
+> DrOne is **not** an emergency service, hospital, pharmacy, blood bank or doctor.
 > In an emergency call **999**.
 
 ## Features (Round 1 prototype)
@@ -85,7 +85,7 @@ shown as confirmed.
 
 ## Design
 
-Figma: ShasthoSheba AI — Round 1 Prototype (mobile screens, desktop screens, design
+Figma: DrOne — Round 1 Prototype (mobile screens, desktop screens, design
 system). The coded UI follows the same tokens, type and components.
 
 ## AI tools, APIs and libraries disclosure

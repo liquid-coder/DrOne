@@ -57,7 +57,7 @@ export const landingMessages = defineMessages({
 
 export const welcomeMessages = defineMessages({
   en: {
-    tagline: "ShasthoSheba AI — your trusted guide to care, medicine and blood help in Bangladesh.",
+    tagline: "DrOne — your trusted AI guide to care, medicine and blood help in Bangladesh.",
     chooseLanguage: "Choose language",
     phoneLabel: "Mobile number",
     phoneError: "Enter a valid Bangladeshi mobile number (01XXXXXXXXX).",
@@ -70,7 +70,7 @@ export const welcomeMessages = defineMessages({
     terms: "By continuing you agree to the Privacy Notice & Terms.",
   },
   bn: {
-    tagline: "স্বাস্থ্যসেবা AI — বাংলাদেশে চিকিৎসা, ওষুধ ও রক্তের সাহায্যের নির্ভরযোগ্য গাইড।",
+    tagline: "DrOne — বাংলাদেশে চিকিৎসা, ওষুধ ও রক্তের সাহায্যের নির্ভরযোগ্য গাইড।",
     chooseLanguage: "ভাষা নির্বাচন করুন",
     phoneLabel: "মোবাইল নম্বর",
     phoneError: "সঠিক বাংলাদেশি মোবাইল নম্বর দিন (01XXXXXXXXX)।",

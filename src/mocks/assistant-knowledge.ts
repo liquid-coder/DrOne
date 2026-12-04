@@ -87,7 +87,7 @@ export const INTENT_RULES: IntentRule[] = [
       en: "I can open the blood request form. It goes only to verified blood banks and hospitals, who will contact you directly. Never pay or accept payment for blood.",
     },
     followUp: { bn: "কোন হাসপাতালে এবং কবের মধ্যে রক্ত লাগবে?", en: "Which hospital, and by when is the blood needed?" },
-    sources: [src("help-bloodlink", "ShasthoSheba help: How BloodLink works")],
+    sources: [src("help-bloodlink", "DrOne help: How BloodLink works")],
     action: {
       bn: { type: "open_blood_request", label: "রক্তের অনুরোধ ফর্ম খুলুন", href: "/blood/" },
       en: { type: "open_blood_request", label: "Open blood request form", href: "/blood/" },
@@ -104,7 +104,7 @@ export const INTENT_RULES: IntentRule[] = [
       bn: "দুঃখিত, আমি কোনো ওষুধ বা ডোজ বলে দিতে পারি না — বয়স, ওজন ও অন্যান্য অসুখ অনুযায়ী এটি নিবন্ধিত ডাক্তার বা ফার্মাসিস্টকে ঠিক করতে হবে। আমি যাচাইকৃত ডাক্তার খুঁজে দিতে বা কোন ফার্মেসিতে ওষুধটি আছে তা দেখাতে পারি।",
       en: "Sorry, I can't recommend medicines or doses — a registered doctor or pharmacist has to decide based on age, weight and other conditions. I can help you find a verified doctor, or check which pharmacy has a medicine.",
     },
-    sources: [src("policy-no-prescribing", "ShasthoSheba safety policy: no prescribing")],
+    sources: [src("policy-no-prescribing", "DrOne safety policy: no prescribing")],
     action: doctorsAction(null, "যাচাইকৃত ডাক্তার খুঁজুন", "Find a verified doctor"),
   },
   {
@@ -114,7 +114,7 @@ export const INTENT_RULES: IntentRule[] = [
       bn: "MediFind-এ ওষুধের নাম (ব্র্যান্ড বা জেনেরিক) লিখে কাছের ফার্মেসির স্টক অবস্থা ও সর্বশেষ আপডেটের সময় দেখতে পারবেন। ফার্মেসি নিশ্চিত না করা পর্যন্ত কিছু রিজার্ভ হয় না।",
       en: "In MediFind you can search a brand or generic name and see stock status at nearby pharmacies with the last-updated time. Nothing is reserved until the pharmacy confirms.",
     },
-    sources: [src("help-medifind", "ShasthoSheba help: Reading stock status")],
+    sources: [src("help-medifind", "DrOne help: Reading stock status")],
     action: {
       bn: { type: "search_pharmacies", label: "কাছের ফার্মেসিতে ওষুধ খুঁজুন", href: "/medicines/" },
       en: { type: "search_pharmacies", label: "Search nearby pharmacies", href: "/medicines/" },
@@ -127,7 +127,7 @@ export const INTENT_RULES: IntentRule[] = [
       bn: "DoctorConnect-এ যাচাইকৃত ডাক্তার বেছে নিয়ে অ্যাপয়েন্টমেন্টের অনুরোধ পাঠাতে পারবেন। চূড়ান্ত সময় ক্লিনিক নিশ্চিত করবে।",
       en: "In DoctorConnect you can pick a verified doctor and send an appointment request. The clinic confirms the final time.",
     },
-    sources: [src("help-doctorconnect", "ShasthoSheba help: Appointment requests")],
+    sources: [src("help-doctorconnect", "DrOne help: Appointment requests")],
     action: doctorsAction(null, "ডাক্তার দেখুন ও অনুরোধ পাঠান", "Browse doctors and request a slot"),
   },
   {
@@ -138,7 +138,7 @@ export const INTENT_RULES: IntentRule[] = [
       en: "I can show verified doctors near you, filtered by specialty. Verified doctors are listed first; no one can pay to rank higher.",
     },
     followUp: { bn: "কোন সমস্যার জন্য ডাক্তার খুঁজছেন?", en: "What is the problem you need a doctor for?" },
-    sources: [src("help-verification", "ShasthoSheba help: How providers are verified")],
+    sources: [src("help-verification", "DrOne help: How providers are verified")],
     action: doctorsAction(null, "যাচাইকৃত ডাক্তার খুঁজুন", "Search verified doctors"),
   },
   {
@@ -148,7 +148,7 @@ export const INTENT_RULES: IntentRule[] = [
       bn: "হেলথ ওয়ালেটে প্রেসক্রিপশন ও রিপোর্ট গোপনে রাখতে পারবেন। চাইলে নির্দিষ্ট ডাক্তারকে নির্দিষ্ট সময়ের জন্য দেখার অনুমতি দিতে ও যেকোনো সময় বাতিল করতে পারবেন। আমি রিপোর্টের ফলাফল ব্যাখ্যা বা রোগ নির্ণয় করি না।",
       en: "In the Health Wallet you can keep prescriptions and reports private, share them with a specific doctor for a set time, and revoke access anytime. I don't interpret results or diagnose.",
     },
-    sources: [src("help-wallet", "ShasthoSheba help: Sharing records safely")],
+    sources: [src("help-wallet", "DrOne help: Sharing records safely")],
     action: {
       bn: { type: "open_records", label: "হেলথ ওয়ালেট খুলুন", href: "/records/" },
       en: { type: "open_records", label: "Open Health Wallet", href: "/records/" },

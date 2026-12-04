@@ -12,7 +12,7 @@ const hind = Hind_Siliguri({
 });
 
 export const metadata: Metadata = {
-  title: { default: "ShasthoSheba AI — স্বাস্থ্যসেবা AI", template: "%s · ShasthoSheba AI" },
+  title: { default: "DrOne — AI health navigator for Bangladesh", template: "%s · DrOne" },
   description:
     "Bilingual healthcare access prototype for Bangladesh: AI navigation, medicine availability, doctors, blood requests and a private health wallet. Round 1 frontend prototype with demo data.",
 };

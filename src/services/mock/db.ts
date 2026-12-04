@@ -4,7 +4,7 @@
  * Not a backend: everything lives in the visitor's own browser.
  */
 
-const PREFIX = "shasthosheba:v1:";
+const PREFIX = "drone:v1:";
 
 interface Entity {
   id: string;

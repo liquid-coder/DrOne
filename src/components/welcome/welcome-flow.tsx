@@ -48,7 +48,7 @@ export function WelcomeFlow() {
   return (
     <main className="mx-auto flex min-h-dvh max-w-md flex-col items-center gap-5 px-5 py-10">
       <Logo size="lg" href="/" />
-      <h1 className="text-3xl font-bold">স্বাস্থ্যসেবা AI</h1>
+      <h1 className="text-3xl font-bold">DrOne</h1>
       <p className="text-center text-sm text-text-muted">{t("tagline")}</p>
 
       <Card className="w-full">
