@@ -94,6 +94,9 @@ system). The coded UI follows the same tokens, type and components.
 - **Claude (Anthropic) via Claude Code** — architecture and pipeline planning, the Figma
   design (generated through the Figma MCP connector), and AI-assisted coding of the
   frontend foundation. All generated code was reviewed by the team.
+- **Part 2 (HealthGuide AI Navigator, `/assistant`)** — the chat screen and the local
+  rule-based engine (`src/services/mock/assistant.ts`, `src/mocks/assistant-knowledge.ts`)
+  were written with Claude via Claude Code and reviewed by the team.
 - Team members may use additional AI assistants; each is listed here before submission.
 
 **APIs**

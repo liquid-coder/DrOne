@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
-import { ComingSoon } from "@/components/layout/coming-soon";
+import { AssistantScreen } from "@/components/assistant/assistant-screen";
 
 export const metadata: Metadata = { title: "AI Navigator" };
 
-/** PART 2 OWNS THIS FILE — replace with the real screen (see team handbook). */
 export default function Page() {
-  return <ComingSoon part={2} title="AI Navigator" />;
+  return <AssistantScreen />;
 }
