@@ -17,6 +17,8 @@ export const mockMedicineService: MedicineService = {
     return simulate(medicines.filter((m) => matches(q, [m.brandName, m.genericName, ...m.aliases])));
   },
 
+  list: () => simulate(medicines),
+
   getById: (id) => simulate(medicines.find((m) => m.id === id)),
 
   getAvailability(medicineId) {

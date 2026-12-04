@@ -41,6 +41,8 @@ export interface FacilityService {
 
 export interface MedicineService {
   search(query: string): Promise<Medicine[]>;
+  /** Full catalogue (pharmacy inventory editor). */
+  list(): Promise<Medicine[]>;
   getById(id: string): Promise<Medicine | undefined>;
   /** Pharmacies + derived stock status for one medicine, nearest first. */
   getAvailability(medicineId: string): Promise<PharmacyAvailability[]>;

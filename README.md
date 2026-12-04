@@ -97,6 +97,9 @@ system). The coded UI follows the same tokens, type and components.
 - **Part 2 (HealthGuide AI Navigator, `/assistant`)** — the chat screen and the local
   rule-based engine (`src/services/mock/assistant.ts`, `src/mocks/assistant-knowledge.ts`)
   were written with Claude via Claude Code and reviewed by the team.
+- **Part 3 (MediFind `/medicines`, DoctorConnect `/doctors`, Pharmacy console `/provider`)** —
+  screens in `src/components/medicines`, `doctors` and `provider` were written with Claude
+  via Claude Code and reviewed by the team.
 - Team members may use additional AI assistants; each is listed here before submission.
 
 **APIs**
