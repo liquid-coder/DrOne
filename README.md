@@ -3,7 +3,7 @@
 **Intelligent healthcare access & emergency coordination for Bangladesh.**
 Aethermind 2026 · Medical & Healthcare · Round 1 frontend prototype.
 
-**Live demo:** https://dr-one-sable.vercel.app/
+**Live demo:** https://drone-bd.vercel.app/
 
 DrOne is one trusted access layer that helps people in Bangladesh find the right
 next step in care: a safe bilingual AI navigator, medicine availability at nearby
