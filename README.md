@@ -3,6 +3,8 @@
 **Intelligent healthcare access & emergency coordination for Bangladesh.**
 Aethermind 2026 · Medical & Healthcare · Round 1 frontend prototype.
 
+**Live demo:** https://dr-one-sable.vercel.app/
+
 ShasthoSheba AI is one trusted access layer that helps people in Bangladesh find the right
 next step in care: a safe bilingual AI navigator, medicine availability at nearby
 pharmacies, verified doctors, private blood requests to verified facilities, and a private
